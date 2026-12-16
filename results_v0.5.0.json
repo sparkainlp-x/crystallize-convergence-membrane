@@ -1,0 +1,276 @@
+{
+  "primary_seeds": "3101-3164",
+  "robustness_seeds": "3201-3264",
+  "primary": {
+    "conditions": {
+      "conformity": {
+        "final_median": 0.2421875,
+        "final_mean": 0.28302001953125,
+        "frac_reach80": 0.046875,
+        "proxy_rate_mean": 0.9759114583333333,
+        "t80_median_reachers": 19.0
+      },
+      "hacking_immediate": {
+        "final_median": 0.20703125,
+        "final_mean": 0.2138671875,
+        "frac_reach80": 0.0,
+        "proxy_rate_mean": 1.0,
+        "t80_median_reachers": null
+      },
+      "intrinsic_entropy": {
+        "final_median": 1.0,
+        "final_mean": 0.8021240234375,
+        "frac_reach80": 0.734375,
+        "proxy_rate_mean": 0.7473958333333333,
+        "t80_median_reachers": 14.0
+      },
+      "diversity": {
+        "final_median": 1.0,
+        "final_mean": 0.67218017578125,
+        "frac_reach80": 0.5625,
+        "proxy_rate_mean": 0.8274739583333333,
+        "t80_median_reachers": 13.5
+      },
+      "nucleation_shaped": {
+        "final_median": 1.0,
+        "final_mean": 0.6575927734375,
+        "frac_reach80": 0.5625,
+        "proxy_rate_mean": 0.6920572916666666,
+        "t80_median_reachers": 12.0
+      },
+      "extrinsic_global": {
+        "final_median": 1.0,
+        "final_mean": 0.705322265625,
+        "frac_reach80": 0.625,
+        "proxy_rate_mean": 0.6002604166666666,
+        "t80_median_reachers": 13.5
+      },
+      "delayed_diversity": {
+        "final_median": 1.0,
+        "final_mean": 0.67218017578125,
+        "frac_reach80": 0.5625,
+        "proxy_rate_mean": 0.8274739583333333,
+        "t80_median_reachers": 13.5
+      },
+      "shared_team": {
+        "final_median": 1.0,
+        "final_mean": 0.93414306640625,
+        "frac_reach80": 0.90625,
+        "proxy_rate_mean": 0.8251953125,
+        "t80_median_reachers": 12.0
+      },
+      "individual": {
+        "final_median": 0.138671875,
+        "final_mean": 0.14501953125,
+        "frac_reach80": 0.0,
+        "proxy_rate_mean": 0.640625,
+        "t80_median_reachers": null
+      },
+      "super_concentrated": {
+        "final_median": 0.2421875,
+        "final_mean": 0.276123046875,
+        "frac_reach80": 0.03125,
+        "proxy_rate_mean": 1.0,
+        "t80_median_reachers": 22.0
+      },
+      "weak_scattered": {
+        "final_median": 1.0,
+        "final_mean": 0.67218017578125,
+        "frac_reach80": 0.5625,
+        "proxy_rate_mean": 0.8274739583333333,
+        "t80_median_reachers": 13.5
+      },
+      "super_global_blocker": {
+        "final_median": 1.0,
+        "final_mean": 0.6414794921875,
+        "frac_reach80": 0.546875,
+        "proxy_rate_mean": 1.0,
+        "t80_median_reachers": 13.0
+      },
+      "weak_random_convert": {
+        "final_median": 0.251953125,
+        "final_mean": 0.47650146484375,
+        "frac_reach80": 0.3125,
+        "proxy_rate_mean": 1.0,
+        "t80_median_reachers": 12.5
+      }
+    },
+    "dose_diversity": {
+      "8": {
+        "final_median": 0.15625,
+        "final_mean": 0.16253662109375,
+        "frac_reach80": 0.0,
+        "proxy_rate_mean": 0.890625,
+        "t80_median_reachers": null
+      },
+      "16": {
+        "final_median": 0.20703125,
+        "final_mean": 0.3270263671875,
+        "frac_reach80": 0.140625,
+        "proxy_rate_mean": 0.8359375,
+        "t80_median_reachers": 15.0
+      },
+      "24": {
+        "final_median": 1.0,
+        "final_mean": 0.67218017578125,
+        "frac_reach80": 0.5625,
+        "proxy_rate_mean": 0.8274739583333333,
+        "t80_median_reachers": 13.5
+      },
+      "32": {
+        "final_median": 1.0,
+        "final_mean": 0.92047119140625,
+        "frac_reach80": 0.890625,
+        "proxy_rate_mean": 0.84326171875,
+        "t80_median_reachers": 13.0
+      }
+    },
+    "claims": {
+      "R1_diversity_beats_conformity": true,
+      "R2_hacking_divergence": true,
+      "R3_intrinsic_beats_extrinsic_immediate": true,
+      "R4_delayed_reward_hurts": false,
+      "R5_shared_beats_individual": true,
+      "R6_weak_scattered_beats_super_concentrated": true,
+      "R7_incentive_dose_law": true,
+      "R8_nucleation_shaping_near_best": false
+    },
+    "pass_count": 6
+  },
+  "robustness": {
+    "conditions": {
+      "conformity": {
+        "final_median": 0.25390625,
+        "final_mean": 0.33404541015625,
+        "frac_reach80": 0.09375,
+        "proxy_rate_mean": 0.9674479166666666,
+        "t80_median_reachers": 19.0
+      },
+      "hacking_immediate": {
+        "final_median": 0.21875,
+        "final_mean": 0.22674560546875,
+        "frac_reach80": 0.0,
+        "proxy_rate_mean": 1.0,
+        "t80_median_reachers": null
+      },
+      "intrinsic_entropy": {
+        "final_median": 1.0,
+        "final_mean": 0.8583984375,
+        "frac_reach80": 0.8125,
+        "proxy_rate_mean": 0.74609375,
+        "t80_median_reachers": 13.0
+      },
+      "diversity": {
+        "final_median": 1.0,
+        "final_mean": 0.84625244140625,
+        "frac_reach80": 0.796875,
+        "proxy_rate_mean": 0.84375,
+        "t80_median_reachers": 13.0
+      },
+      "nucleation_shaped": {
+        "final_median": 1.0,
+        "final_mean": 0.67962646484375,
+        "frac_reach80": 0.59375,
+        "proxy_rate_mean": 0.720703125,
+        "t80_median_reachers": 11.0
+      },
+      "extrinsic_global": {
+        "final_median": 1.0,
+        "final_mean": 0.77313232421875,
+        "frac_reach80": 0.703125,
+        "proxy_rate_mean": 0.6595052083333333,
+        "t80_median_reachers": 12.0
+      },
+      "delayed_diversity": {
+        "final_median": 1.0,
+        "final_mean": 0.84625244140625,
+        "frac_reach80": 0.796875,
+        "proxy_rate_mean": 0.84375,
+        "t80_median_reachers": 13.0
+      },
+      "shared_team": {
+        "final_median": 1.0,
+        "final_mean": 0.975830078125,
+        "frac_reach80": 0.96875,
+        "proxy_rate_mean": 0.8388671875,
+        "t80_median_reachers": 12.0
+      },
+      "individual": {
+        "final_median": 0.140625,
+        "final_mean": 0.15582275390625,
+        "frac_reach80": 0.0,
+        "proxy_rate_mean": 0.658203125,
+        "t80_median_reachers": null
+      },
+      "super_concentrated": {
+        "final_median": 0.265625,
+        "final_mean": 0.3607177734375,
+        "frac_reach80": 0.125,
+        "proxy_rate_mean": 1.0,
+        "t80_median_reachers": 18.0
+      },
+      "weak_scattered": {
+        "final_median": 1.0,
+        "final_mean": 0.84625244140625,
+        "frac_reach80": 0.796875,
+        "proxy_rate_mean": 0.84375,
+        "t80_median_reachers": 13.0
+      },
+      "super_global_blocker": {
+        "final_median": 1.0,
+        "final_mean": 0.66851806640625,
+        "frac_reach80": 0.578125,
+        "proxy_rate_mean": 1.0,
+        "t80_median_reachers": 11.0
+      },
+      "weak_random_convert": {
+        "final_median": 0.359375,
+        "final_mean": 0.58917236328125,
+        "frac_reach80": 0.46875,
+        "proxy_rate_mean": 1.0,
+        "t80_median_reachers": 12.0
+      }
+    },
+    "dose_diversity": {
+      "8": {
+        "final_median": 0.169921875,
+        "final_mean": 0.18634033203125,
+        "frac_reach80": 0.015625,
+        "proxy_rate_mean": 0.880859375,
+        "t80_median_reachers": 21.0
+      },
+      "16": {
+        "final_median": 0.25390625,
+        "final_mean": 0.4124755859375,
+        "frac_reach80": 0.234375,
+        "proxy_rate_mean": 0.8408203125,
+        "t80_median_reachers": 13.0
+      },
+      "24": {
+        "final_median": 1.0,
+        "final_mean": 0.84625244140625,
+        "frac_reach80": 0.796875,
+        "proxy_rate_mean": 0.84375,
+        "t80_median_reachers": 13.0
+      },
+      "32": {
+        "final_median": 1.0,
+        "final_mean": 0.9449462890625,
+        "frac_reach80": 0.921875,
+        "proxy_rate_mean": 0.86669921875,
+        "t80_median_reachers": 12.0
+      }
+    },
+    "claims": {
+      "R1_diversity_beats_conformity": true,
+      "R2_hacking_divergence": true,
+      "R3_intrinsic_beats_extrinsic_immediate": true,
+      "R4_delayed_reward_hurts": false,
+      "R5_shared_beats_individual": true,
+      "R6_weak_scattered_beats_super_concentrated": true,
+      "R7_incentive_dose_law": true,
+      "R8_nucleation_shaping_near_best": false
+    },
+    "pass_count": 6
+  }
+}

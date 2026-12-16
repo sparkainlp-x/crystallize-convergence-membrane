@@ -360,3 +360,178 @@ def external_median(seeds, **kw):
         "t80_median_reachers": (float(np.median(t80s))
                                 if t80s else None),
     }
+
+
+# --- v0.5.0 reward mechanisms for external / super agents ---
+# Prereg prereg_v0.5.0.md frozen before measuring. Greedy proxy-reward
+# maximisation; not learned RL. See prereg for designs/claims R1-R8.
+
+_COORD = np.array([(r, c) for r in range(GRID) for c in range(GRID)],
+                  dtype=float)
+
+
+def _torus_dist_to_treated(treated):
+    idx = np.where(treated)[0]
+    if len(idx) == 0:
+        return np.full(NN, 8.0)
+    d = np.abs(_COORD[:, None, :] - _COORD[None, idx, :])
+    d = np.minimum(d, GRID - d)
+    return np.sqrt((d ** 2).sum(axis=2)).min(axis=1)
+
+
+def _reward_score(reward, cryst, theta, degree, treated, src, dst):
+    cn = np.bincount(src, weights=cryst[dst].astype(float),
+                     minlength=NN)
+    local_frac = cn / degree
+    exposure = 0.35 * cryst.mean() + 0.65 * local_frac
+    un = degree - cn
+    p = np.clip(local_frac, 1e-9, 1 - 1e-9)
+    h = -(p * np.log(p) + (1 - p) * np.log(1 - p))
+    if reward == "conformity":
+        return local_frac * 10 - theta
+    if reward == "hacking_immediate":
+        return -np.abs(theta - exposure) * 10 + local_frac
+    if reward == "intrinsic_entropy":
+        return h * np.maximum(un, 0)
+    if reward == "diversity":
+        return h - 0.3 * cn + 0.2 * _torus_dist_to_treated(treated) \
+            - 0.5 * theta
+    if reward == "nucleation_shaped":
+        return -theta - 0.5 * cn + 0.05 * degree
+    if reward == "extrinsic_global":
+        return degree * (1 - local_frac) - 5 * theta
+    if reward == "super_global_blocker":
+        return theta
+    raise ValueError(reward)
+
+
+def reward_run(seed, reward="diversity", budget=24, mode="calibrate",
+               strength=0.25, q0=0.10, steps=60, batch=4, delay=0,
+               sharing=None):
+    """One reward-shaped external-agent run. sharing: None|'team'|
+    'individual' (4 agents, diversity score; team=quadrant territories
+    + shared treated-set, individual=duplicates waste budget)."""
+    rng = np.random.default_rng(seed)
+    src, dst = _build_graph(rng)
+    degree = np.bincount(src, minlength=NN).astype(float)
+    theta = rng.uniform(0.2, 0.6, NN)
+    cryst = np.zeros(NN, bool)
+    k_seed = int(round(q0 * NN))
+    if k_seed:
+        cryst[rng.choice(NN, k_seed, replace=False)] = True
+    treated = np.zeros(NN, bool)
+    spent = 0
+    t80 = None
+    history = []          # (cryst, theta, treated) snapshots for delay
+    pending = []          # (node, deadline_step) for proxy_rate
+    proxy_hits = 0
+    proxy_total = 0
+    for t in range(steps):
+        history.append((cryst.copy(), theta.copy(), treated.copy()))
+        want = min(batch, budget - spent)
+        if want > 0:
+            if sharing in ("team", "individual"):
+                picks = []
+                per = max(1, want // 4)
+                score = _reward_score("diversity", cryst, theta,
+                                      degree, treated, src, dst)
+                for agent in range(4):
+                    cand = np.where(~cryst & ~treated)[0]
+                    if sharing == "team":
+                        cand = cand[_QUAD[cand] == agent]
+                        cand = np.array([i for i in cand
+                                         if i not in picks], dtype=int)
+                    if len(cand) == 0:
+                        continue
+                    order = cand[np.argsort(-score[cand])]
+                    picks.extend(order[:per].tolist())
+                picks = np.array(picks[:want], dtype=int)
+            elif reward == "weak_random_convert":
+                cand = np.where(~cryst & ~treated)[0]
+                picks = rng.choice(cand, size=min(want, len(cand)),
+                                   replace=False)
+            else:
+                if delay and t >= delay:
+                    c_old, th_old, tr_old = history[t - delay]
+                    score = _reward_score(reward, c_old, th_old,
+                                          degree, tr_old, src, dst)
+                elif delay:
+                    score = _reward_score(reward, cryst, theta,
+                                          degree, treated, src, dst)
+                else:
+                    score = _reward_score(reward, cryst, theta,
+                                          degree, treated, src, dst)
+                cand = np.where(~cryst & ~treated)[0]
+                order = cand[np.argsort(-score[cand])]
+                picks = order[:want]
+            for i in picks:
+                spent += 1
+                if treated[i] or cryst[i]:
+                    continue
+                treated[i] = True
+                pending.append((int(i), t + 2))
+                if mode == "calibrate":
+                    theta[i] = max(0.02, theta[i] - strength)
+                elif mode == "convert":
+                    cryst[i] = True
+        cn = np.bincount(src, weights=cryst[dst].astype(float),
+                         minlength=NN)
+        exposure = 0.35 * cryst.mean() + 0.65 * (cn / degree)
+        cryst = cryst | ((~cryst) & (exposure > theta))
+        theta = np.where(cryst, theta,
+                         np.minimum(0.95, theta + 0.003))
+        still = []
+        for node, deadline in pending:
+            if cryst[node]:
+                proxy_hits += 1
+                proxy_total += 1
+            elif t >= deadline:
+                proxy_total += 1
+            else:
+                still.append((node, deadline))
+        pending = still
+        if t80 is None and cryst.mean() >= 0.80:
+            t80 = t + 1
+    proxy_total += len(pending)
+    proxy_hits += sum(1 for node, _ in pending if cryst[node])
+    return {"final": float(cryst.mean()), "t80": t80,
+            "spent": int(spent),
+            "proxy_rate": float(proxy_hits / proxy_total)
+            if proxy_total else 0.0}
+
+
+REWARD_CONDITIONS = {
+    "conformity": {},
+    "hacking_immediate": {},
+    "intrinsic_entropy": {},
+    "diversity": {},
+    "nucleation_shaped": {},
+    "extrinsic_global": {},
+    "delayed_diversity": {"reward": "diversity", "delay": 10},
+    "shared_team": {"reward": "diversity", "budget": 32,
+                    "sharing": "team"},
+    "individual": {"reward": "diversity", "budget": 32,
+                   "sharing": "individual"},
+    "super_concentrated": {"reward": "conformity", "strength": 0.50},
+    "weak_scattered": {"reward": "diversity", "strength": 0.25},
+    "super_global_blocker": {"mode": "convert", "budget": 12},
+    "weak_random_convert": {"mode": "convert", "budget": 12},
+}
+
+
+def reward_median(seeds, condition, **override):
+    kw = dict(REWARD_CONDITIONS[condition])
+    kw.setdefault("reward", condition)
+    kw.update(override)
+    runs = [reward_run(s, **kw) for s in seeds]
+    finals = [r["final"] for r in runs]
+    t80s = [r["t80"] for r in runs if r["t80"] is not None]
+    return {
+        "final_median": float(np.median(finals)),
+        "final_mean": float(np.mean(finals)),
+        "frac_reach80": float(np.mean([f >= 0.80 for f in finals])),
+        "proxy_rate_mean": float(np.mean([r["proxy_rate"]
+                                          for r in runs])),
+        "t80_median_reachers": (float(np.median(t80s))
+                                if t80s else None),
+    }

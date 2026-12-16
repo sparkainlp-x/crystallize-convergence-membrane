@@ -138,3 +138,29 @@ adaptive 0.32, pulse reach 0.844. Dose is an ignition probability:
 ~50% at B=20, 84% pulse B=24, >93% B=32. Run `run_v030.py`,
 `run_v031.py`; files `prereg/results_v0.3.0.*`,
 `prereg/results_v0.3.1.*`, `test_crystallize_v030.py`.
+
+## v0.5.0 reward mechanisms for external / super agents (6/8 PASS)
+
+Prereg `prereg_v0.5.0.md` frozen first; primary 3101-3164,
+robustness 3201-3264 agree on every verdict. Greedy proxy-reward
+maximisation (not learned RL): diversity/independence reward beats
+conformity (+0.389 mean), intrinsic entropy curiosity beats
+extrinsic-immediate reward (+0.588), shared team reward beats
+individual (+0.789, largest effect), many weak scattered agents
+(strength 0.25) beat one super concentrated agent (strength 0.50)
+by +0.396, incentive dose reach80 monotone 0.000->0.891 (B=8..32).
+Reward hacking divergence PASS: immediate-success proxy_rate 1.000
+with final mean 0.214, reach80 0.000 — proxy success
+anti-correlates with true crystallize. FAILs kept: R4 delayed
+reward identical by design flaw (budget spent in 6 steps, 10-step
+staleness never binds; exploratory stale-front blindness actually
+helps), R8 nucleation shaping good but not near-best (0.658 vs
+intrinsic 0.802). Exploratory fresh seeds: hybrid
+intrinsic+diversity+nucleation reward mean 0.889/reach80 0.844 is
+best design found; super agent wins only as global blocker
+targeting with convert. Best design: shared team reward, hybrid
+curiosity/diversity/nucleation score, scattered territories,
+B>=24-32, early; never reward immediate success or conformity.
+Classical toy only, metaphor, non-claims above retained.
+Run `python3 run_v050.py`; files `prereg/results_v0.5.0.*`,
+`run_v050.py`, `test_crystallize_v050.py`.
