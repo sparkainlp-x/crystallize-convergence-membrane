@@ -1,0 +1,1432 @@
+{
+  "claims_primary": {
+    "G1": false,
+    "G2": false,
+    "G3": true,
+    "G4": false,
+    "G5": false,
+    "G6": false,
+    "G7": false
+  },
+  "claims_robust": {
+    "G1": false,
+    "G2": false,
+    "G3": true,
+    "G4": false,
+    "G5": false,
+    "G6": false,
+    "G7": false
+  },
+  "detail_primary": {
+    "configs": {
+      "none_q10": {
+        "final_median": 0.11328125,
+        "final_mean": 0.11590576171875,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "adaptive_B16": {
+        "final_median": 0.203125,
+        "final_mean": 0.22222900390625,
+        "frac_reach80": 0.015625,
+        "t80_median_reachers": 23.0
+      },
+      "random_B16": {
+        "final_median": 0.15625,
+        "final_mean": 0.2197265625,
+        "frac_reach80": 0.0625,
+        "t80_median_reachers": 15.5
+      },
+      "frontier_B16": {
+        "final_median": 0.1875,
+        "final_mean": 0.1923828125,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "multi_coord_B16": {
+        "final_median": 0.201171875,
+        "final_mean": 0.2215576171875,
+        "frac_reach80": 0.015625,
+        "t80_median_reachers": 25.0
+      },
+      "multi_uncoord_B16": {
+        "final_median": 0.1328125,
+        "final_mean": 0.13482666015625,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "convert_adaptive_B16": {
+        "final_median": 0.21484375,
+        "final_mean": 0.22076416015625,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "observe_adaptive_B16": {
+        "final_median": 0.11328125,
+        "final_mean": 0.11590576171875,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "adaptive_pulse": {
+        "final_median": 0.205078125,
+        "final_mean": 0.2388916015625,
+        "frac_reach80": 0.03125,
+        "t80_median_reachers": 14.0
+      },
+      "adaptive_periodic": {
+        "final_median": 0.193359375,
+        "final_mean": 0.197998046875,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "adaptive_delayed": {
+        "final_median": 0.18359375,
+        "final_mean": 0.18463134765625,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "none_q22": {
+        "final_median": 1.0,
+        "final_mean": 1.0,
+        "frac_reach80": 1.0,
+        "t80_median_reachers": 4.0
+      },
+      "adversarial_q22_B16": {
+        "final_median": 1.0,
+        "final_mean": 1.0,
+        "frac_reach80": 1.0,
+        "t80_median_reachers": 5.0
+      }
+    },
+    "dose_sweep_q10": {
+      "adaptive": {
+        "0": {
+          "final_median": 0.11328125,
+          "final_mean": 0.11590576171875,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "4": {
+          "final_median": 0.134765625,
+          "final_mean": 0.13665771484375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "8": {
+          "final_median": 0.15625,
+          "final_mean": 0.160400390625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "12": {
+          "final_median": 0.1796875,
+          "final_mean": 0.1859130859375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "16": {
+          "final_median": 0.203125,
+          "final_mean": 0.22222900390625,
+          "frac_reach80": 0.015625,
+          "t80_median_reachers": 23.0
+        },
+        "24": {
+          "final_median": 0.26171875,
+          "final_mean": 0.32354736328125,
+          "frac_reach80": 0.078125,
+          "t80_median_reachers": 17.0
+        },
+        "32": {
+          "final_median": 0.361328125,
+          "final_mean": 0.50543212890625,
+          "frac_reach80": 0.25,
+          "t80_median_reachers": 18.0
+        },
+        "48": {
+          "final_median": 1.0,
+          "final_mean": 0.8873291015625,
+          "frac_reach80": 0.8125,
+          "t80_median_reachers": 16.0
+        }
+      },
+      "random": {
+        "0": {
+          "final_median": 0.11328125,
+          "final_mean": 0.11590576171875,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "4": {
+          "final_median": 0.12109375,
+          "final_mean": 0.12762451171875,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "8": {
+          "final_median": 0.13671875,
+          "final_mean": 0.139892578125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "12": {
+          "final_median": 0.1484375,
+          "final_mean": 0.1551513671875,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "16": {
+          "final_median": 0.15625,
+          "final_mean": 0.2197265625,
+          "frac_reach80": 0.0625,
+          "t80_median_reachers": 15.5
+        },
+        "24": {
+          "final_median": 0.19140625,
+          "final_mean": 0.391845703125,
+          "frac_reach80": 0.25,
+          "t80_median_reachers": 14.0
+        },
+        "32": {
+          "final_median": 0.337890625,
+          "final_mean": 0.59564208984375,
+          "frac_reach80": 0.484375,
+          "t80_median_reachers": 13.0
+        },
+        "48": {
+          "final_median": 1.0,
+          "final_mean": 0.91827392578125,
+          "frac_reach80": 0.890625,
+          "t80_median_reachers": 15.0
+        }
+      }
+    },
+    "q0_curve": {
+      "none": {
+        "0.02": {
+          "final_median": 0.01953125,
+          "final_mean": 0.01995849609375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.04": {
+          "final_median": 0.0390625,
+          "final_mean": 0.03948974609375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.06": {
+          "final_median": 0.05859375,
+          "final_mean": 0.060302734375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.08": {
+          "final_median": 0.08203125,
+          "final_mean": 0.0841064453125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.1": {
+          "final_median": 0.11328125,
+          "final_mean": 0.11590576171875,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.12": {
+          "final_median": 0.14453125,
+          "final_mean": 0.15631103515625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.14": {
+          "final_median": 0.208984375,
+          "final_mean": 0.368896484375,
+          "frac_reach80": 0.203125,
+          "t80_median_reachers": 13.0
+        },
+        "0.16": {
+          "final_median": 1.0,
+          "final_mean": 0.8123779296875,
+          "frac_reach80": 0.75,
+          "t80_median_reachers": 9.0
+        },
+        "0.18": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 6.5
+        },
+        "0.2": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 5.0
+        },
+        "0.22": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 4.0
+        },
+        "0.24": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 4.0
+        },
+        "0.26": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        },
+        "0.28": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        },
+        "0.3": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        }
+      },
+      "adaptive_B16": {
+        "0.02": {
+          "final_median": 0.08203125,
+          "final_mean": 0.0836181640625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.04": {
+          "final_median": 0.1015625,
+          "final_mean": 0.10430908203125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.06": {
+          "final_median": 0.125,
+          "final_mean": 0.12799072265625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.08": {
+          "final_median": 0.15625,
+          "final_mean": 0.15997314453125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.1": {
+          "final_median": 0.203125,
+          "final_mean": 0.22222900390625,
+          "frac_reach80": 0.015625,
+          "t80_median_reachers": 23.0
+        },
+        "0.12": {
+          "final_median": 0.291015625,
+          "final_mean": 0.43670654296875,
+          "frac_reach80": 0.21875,
+          "t80_median_reachers": 15.0
+        },
+        "0.14": {
+          "final_median": 1.0,
+          "final_mean": 0.86883544921875,
+          "frac_reach80": 0.8125,
+          "t80_median_reachers": 10.5
+        },
+        "0.16": {
+          "final_median": 1.0,
+          "final_mean": 0.9892578125,
+          "frac_reach80": 0.984375,
+          "t80_median_reachers": 7.0
+        },
+        "0.18": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 6.0
+        },
+        "0.2": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 5.0
+        },
+        "0.22": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 4.0
+        },
+        "0.24": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 4.0
+        },
+        "0.26": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        },
+        "0.28": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        },
+        "0.3": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        }
+      }
+    },
+    "qstar_none": 0.16,
+    "qstar_adaptive_B16": 0.14,
+    "minimal_dose_adaptive": 48,
+    "minimal_dose_random": 48,
+    "strategy_ranking_B16": {
+      "random": {
+        "final_median": 0.15625,
+        "final_mean": 0.2197265625,
+        "frac_reach80": 0.0625,
+        "t80_median_reachers": 15.5
+      },
+      "highest_error": {
+        "final_median": 0.1171875,
+        "final_mean": 0.120361328125,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "lowest_theta": {
+        "final_median": 0.2265625,
+        "final_mean": 0.3184814453125,
+        "frac_reach80": 0.109375,
+        "t80_median_reachers": 16.0
+      },
+      "highest_theta": {
+        "final_median": 0.11328125,
+        "final_mean": 0.11749267578125,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "border": {
+        "final_median": 0.21484375,
+        "final_mean": 0.2857666015625,
+        "frac_reach80": 0.078125,
+        "t80_median_reachers": 17.0
+      },
+      "hub": {
+        "final_median": 0.21484375,
+        "final_mean": 0.3668212890625,
+        "frac_reach80": 0.203125,
+        "t80_median_reachers": 15.0
+      },
+      "disagreement": {
+        "final_median": 0.19921875,
+        "final_mean": 0.220703125,
+        "frac_reach80": 0.015625,
+        "t80_median_reachers": 16.0
+      },
+      "entropy": {
+        "final_median": 0.25,
+        "final_mean": 0.43353271484375,
+        "frac_reach80": 0.265625,
+        "t80_median_reachers": 17.0
+      },
+      "frontier": {
+        "final_median": 0.1875,
+        "final_mean": 0.1923828125,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "adaptive": {
+        "final_median": 0.203125,
+        "final_mean": 0.22222900390625,
+        "frac_reach80": 0.015625,
+        "t80_median_reachers": 23.0
+      },
+      "multi_coord": {
+        "final_median": 0.201171875,
+        "final_mean": 0.2215576171875,
+        "frac_reach80": 0.015625,
+        "t80_median_reachers": 25.0
+      },
+      "multi_uncoord": {
+        "final_median": 0.1328125,
+        "final_mean": 0.13482666015625,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      }
+    },
+    "strategy_ranking_B32": {
+      "random": {
+        "final_median": 0.337890625,
+        "final_mean": 0.59564208984375,
+        "frac_reach80": 0.484375,
+        "t80_median_reachers": 13.0
+      },
+      "highest_error": {
+        "final_median": 0.125,
+        "final_mean": 0.13037109375,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "lowest_theta": {
+        "final_median": 1.0,
+        "final_mean": 0.91717529296875,
+        "frac_reach80": 0.875,
+        "t80_median_reachers": 12.5
+      },
+      "highest_theta": {
+        "final_median": 0.1171875,
+        "final_mean": 0.12200927734375,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "border": {
+        "final_median": 1.0,
+        "final_mean": 0.83758544921875,
+        "frac_reach80": 0.75,
+        "t80_median_reachers": 15.0
+      },
+      "hub": {
+        "final_median": 1.0,
+        "final_mean": 0.9244384765625,
+        "frac_reach80": 0.90625,
+        "t80_median_reachers": 12.0
+      },
+      "disagreement": {
+        "final_median": 0.728515625,
+        "final_mean": 0.66168212890625,
+        "frac_reach80": 0.5,
+        "t80_median_reachers": 16.0
+      },
+      "entropy": {
+        "final_median": 1.0,
+        "final_mean": 0.928955078125,
+        "frac_reach80": 0.90625,
+        "t80_median_reachers": 12.0
+      },
+      "frontier": {
+        "final_median": 0.33203125,
+        "final_mean": 0.5167236328125,
+        "frac_reach80": 0.296875,
+        "t80_median_reachers": 19.0
+      },
+      "adaptive": {
+        "final_median": 0.361328125,
+        "final_mean": 0.50543212890625,
+        "frac_reach80": 0.25,
+        "t80_median_reachers": 18.0
+      },
+      "multi_coord": {
+        "final_median": 1.0,
+        "final_mean": 0.72735595703125,
+        "frac_reach80": 0.59375,
+        "t80_median_reachers": 16.0
+      },
+      "multi_uncoord": {
+        "final_median": 0.15234375,
+        "final_mean": 0.1556396484375,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      }
+    },
+    "exploratory": {
+      "convert_random_B16": {
+        "final_median": 1.0,
+        "final_mean": 0.82611083984375,
+        "frac_reach80": 0.765625,
+        "t80_median_reachers": 11.0
+      },
+      "convert_adaptive_B32": {
+        "final_median": 0.4140625,
+        "final_mean": 0.6240234375,
+        "frac_reach80": 0.4375,
+        "t80_median_reachers": 15.0
+      },
+      "adaptive_q14_B16": {
+        "final_median": 1.0,
+        "final_mean": 0.86883544921875,
+        "frac_reach80": 0.8125,
+        "t80_median_reachers": 10.5
+      },
+      "adaptive_q18_B16": {
+        "final_median": 1.0,
+        "final_mean": 1.0,
+        "frac_reach80": 1.0,
+        "t80_median_reachers": 6.0
+      },
+      "none_q18": {
+        "final_median": 1.0,
+        "final_mean": 1.0,
+        "frac_reach80": 1.0,
+        "t80_median_reachers": 6.5
+      },
+      "none_q30": {
+        "final_median": 1.0,
+        "final_mean": 1.0,
+        "frac_reach80": 1.0,
+        "t80_median_reachers": 3.0
+      }
+    }
+  },
+  "detail_robust": {
+    "configs": {
+      "none_q10": {
+        "final_median": 0.11328125,
+        "final_mean": 0.1182861328125,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "adaptive_B16": {
+        "final_median": 0.21484375,
+        "final_mean": 0.23004150390625,
+        "frac_reach80": 0.015625,
+        "t80_median_reachers": 15.0
+      },
+      "random_B16": {
+        "final_median": 0.171875,
+        "final_mean": 0.2677001953125,
+        "frac_reach80": 0.109375,
+        "t80_median_reachers": 16.0
+      },
+      "frontier_B16": {
+        "final_median": 0.1953125,
+        "final_mean": 0.24114990234375,
+        "frac_reach80": 0.046875,
+        "t80_median_reachers": 19.0
+      },
+      "multi_coord_B16": {
+        "final_median": 0.205078125,
+        "final_mean": 0.254638671875,
+        "frac_reach80": 0.046875,
+        "t80_median_reachers": 17.0
+      },
+      "multi_uncoord_B16": {
+        "final_median": 0.12890625,
+        "final_mean": 0.1343994140625,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "convert_adaptive_B16": {
+        "final_median": 0.22265625,
+        "final_mean": 0.26129150390625,
+        "frac_reach80": 0.03125,
+        "t80_median_reachers": 16.0
+      },
+      "observe_adaptive_B16": {
+        "final_median": 0.11328125,
+        "final_mean": 0.1182861328125,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "adaptive_pulse": {
+        "final_median": 0.212890625,
+        "final_mean": 0.2872314453125,
+        "frac_reach80": 0.078125,
+        "t80_median_reachers": 13.0
+      },
+      "adaptive_periodic": {
+        "final_median": 0.197265625,
+        "final_mean": 0.2144775390625,
+        "frac_reach80": 0.015625,
+        "t80_median_reachers": 29.0
+      },
+      "adaptive_delayed": {
+        "final_median": 0.181640625,
+        "final_mean": 0.18768310546875,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "none_q22": {
+        "final_median": 1.0,
+        "final_mean": 1.0,
+        "frac_reach80": 1.0,
+        "t80_median_reachers": 4.5
+      },
+      "adversarial_q22_B16": {
+        "final_median": 1.0,
+        "final_mean": 1.0,
+        "frac_reach80": 1.0,
+        "t80_median_reachers": 5.0
+      }
+    },
+    "dose_sweep_q10": {
+      "adaptive": {
+        "0": {
+          "final_median": 0.11328125,
+          "final_mean": 0.1182861328125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "4": {
+          "final_median": 0.13671875,
+          "final_mean": 0.14093017578125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "8": {
+          "final_median": 0.16015625,
+          "final_mean": 0.164306640625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "12": {
+          "final_median": 0.1875,
+          "final_mean": 0.19171142578125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "16": {
+          "final_median": 0.21484375,
+          "final_mean": 0.23004150390625,
+          "frac_reach80": 0.015625,
+          "t80_median_reachers": 15.0
+        },
+        "24": {
+          "final_median": 0.283203125,
+          "final_mean": 0.380615234375,
+          "frac_reach80": 0.140625,
+          "t80_median_reachers": 20.0
+        },
+        "32": {
+          "final_median": 0.365234375,
+          "final_mean": 0.56707763671875,
+          "frac_reach80": 0.359375,
+          "t80_median_reachers": 18.0
+        },
+        "48": {
+          "final_median": 1.0,
+          "final_mean": 0.8779296875,
+          "frac_reach80": 0.796875,
+          "t80_median_reachers": 15.0
+        }
+      },
+      "random": {
+        "0": {
+          "final_median": 0.11328125,
+          "final_mean": 0.1182861328125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "4": {
+          "final_median": 0.125,
+          "final_mean": 0.13580322265625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "8": {
+          "final_median": 0.13671875,
+          "final_mean": 0.1517333984375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "12": {
+          "final_median": 0.1484375,
+          "final_mean": 0.21539306640625,
+          "frac_reach80": 0.0625,
+          "t80_median_reachers": 16.5
+        },
+        "16": {
+          "final_median": 0.171875,
+          "final_mean": 0.2677001953125,
+          "frac_reach80": 0.109375,
+          "t80_median_reachers": 16.0
+        },
+        "24": {
+          "final_median": 0.25,
+          "final_mean": 0.523193359375,
+          "frac_reach80": 0.40625,
+          "t80_median_reachers": 15.0
+        },
+        "32": {
+          "final_median": 1.0,
+          "final_mean": 0.67767333984375,
+          "frac_reach80": 0.59375,
+          "t80_median_reachers": 13.0
+        },
+        "48": {
+          "final_median": 1.0,
+          "final_mean": 0.92578125,
+          "frac_reach80": 0.90625,
+          "t80_median_reachers": 13.0
+        }
+      }
+    },
+    "q0_curve": {
+      "none": {
+        "0.02": {
+          "final_median": 0.01953125,
+          "final_mean": 0.019775390625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.04": {
+          "final_median": 0.0390625,
+          "final_mean": 0.03948974609375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.06": {
+          "final_median": 0.05859375,
+          "final_mean": 0.05999755859375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.08": {
+          "final_median": 0.08203125,
+          "final_mean": 0.0833740234375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.1": {
+          "final_median": 0.11328125,
+          "final_mean": 0.1182861328125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.12": {
+          "final_median": 0.150390625,
+          "final_mean": 0.1800537109375,
+          "frac_reach80": 0.015625,
+          "t80_median_reachers": 13.0
+        },
+        "0.14": {
+          "final_median": 0.2109375,
+          "final_mean": 0.43682861328125,
+          "frac_reach80": 0.296875,
+          "t80_median_reachers": 12.0
+        },
+        "0.16": {
+          "final_median": 1.0,
+          "final_mean": 0.8128662109375,
+          "frac_reach80": 0.75,
+          "t80_median_reachers": 9.0
+        },
+        "0.18": {
+          "final_median": 1.0,
+          "final_mean": 0.9881591796875,
+          "frac_reach80": 0.984375,
+          "t80_median_reachers": 7.0
+        },
+        "0.2": {
+          "final_median": 1.0,
+          "final_mean": 0.98858642578125,
+          "frac_reach80": 0.984375,
+          "t80_median_reachers": 5.0
+        },
+        "0.22": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 4.5
+        },
+        "0.24": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 4.0
+        },
+        "0.26": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        },
+        "0.28": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        },
+        "0.3": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        }
+      },
+      "adaptive_B16": {
+        "0.02": {
+          "final_median": 0.08203125,
+          "final_mean": 0.0831298828125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.04": {
+          "final_median": 0.10546875,
+          "final_mean": 0.10498046875,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.06": {
+          "final_median": 0.12890625,
+          "final_mean": 0.12933349609375,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.08": {
+          "final_median": 0.15234375,
+          "final_mean": 0.1573486328125,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "0.1": {
+          "final_median": 0.21484375,
+          "final_mean": 0.23004150390625,
+          "frac_reach80": 0.015625,
+          "t80_median_reachers": 15.0
+        },
+        "0.12": {
+          "final_median": 0.30078125,
+          "final_mean": 0.54296875,
+          "frac_reach80": 0.375,
+          "t80_median_reachers": 13.0
+        },
+        "0.14": {
+          "final_median": 1.0,
+          "final_mean": 0.8519287109375,
+          "frac_reach80": 0.78125,
+          "t80_median_reachers": 9.0
+        },
+        "0.16": {
+          "final_median": 1.0,
+          "final_mean": 0.9903564453125,
+          "frac_reach80": 0.984375,
+          "t80_median_reachers": 7.0
+        },
+        "0.18": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 6.0
+        },
+        "0.2": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 5.0
+        },
+        "0.22": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 4.0
+        },
+        "0.24": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 4.0
+        },
+        "0.26": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        },
+        "0.28": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        },
+        "0.3": {
+          "final_median": 1.0,
+          "final_mean": 1.0,
+          "frac_reach80": 1.0,
+          "t80_median_reachers": 3.0
+        }
+      }
+    },
+    "qstar_none": 0.16,
+    "qstar_adaptive_B16": 0.14,
+    "minimal_dose_adaptive": 48,
+    "minimal_dose_random": 32
+  },
+  "exploratory_posthoc_fresh_seeds": {
+    "dose_top_strategies_fresh": {
+      "entropy": {
+        "8": {
+          "final_median": 0.15234375,
+          "final_mean": 0.18780517578125,
+          "frac_reach80": 0.03125,
+          "t80_median_reachers": 23.0
+        },
+        "12": {
+          "final_median": 0.173828125,
+          "final_mean": 0.27020263671875,
+          "frac_reach80": 0.109375,
+          "t80_median_reachers": 15.0
+        },
+        "16": {
+          "final_median": 0.216796875,
+          "final_mean": 0.38555908203125,
+          "frac_reach80": 0.21875,
+          "t80_median_reachers": 16.0
+        },
+        "20": {
+          "final_median": 1.0,
+          "final_mean": 0.63739013671875,
+          "frac_reach80": 0.53125,
+          "t80_median_reachers": 15.0
+        },
+        "24": {
+          "final_median": 1.0,
+          "final_mean": 0.77374267578125,
+          "frac_reach80": 0.703125,
+          "t80_median_reachers": 13.0
+        },
+        "32": {
+          "final_median": 1.0,
+          "final_mean": 0.9776611328125,
+          "frac_reach80": 0.96875,
+          "t80_median_reachers": 13.0
+        }
+      },
+      "hub": {
+        "8": {
+          "final_median": 0.13671875,
+          "final_mean": 0.15985107421875,
+          "frac_reach80": 0.015625,
+          "t80_median_reachers": 25.0
+        },
+        "12": {
+          "final_median": 0.158203125,
+          "final_mean": 0.2333984375,
+          "frac_reach80": 0.078125,
+          "t80_median_reachers": 18.0
+        },
+        "16": {
+          "final_median": 0.19921875,
+          "final_mean": 0.2900390625,
+          "frac_reach80": 0.109375,
+          "t80_median_reachers": 14.0
+        },
+        "20": {
+          "final_median": 0.275390625,
+          "final_mean": 0.5234375,
+          "frac_reach80": 0.390625,
+          "t80_median_reachers": 15.0
+        },
+        "24": {
+          "final_median": 1.0,
+          "final_mean": 0.68218994140625,
+          "frac_reach80": 0.59375,
+          "t80_median_reachers": 14.0
+        },
+        "32": {
+          "final_median": 1.0,
+          "final_mean": 0.913818359375,
+          "frac_reach80": 0.890625,
+          "t80_median_reachers": 13.0
+        }
+      },
+      "lowest_theta": {
+        "8": {
+          "final_median": 0.1640625,
+          "final_mean": 0.19134521484375,
+          "frac_reach80": 0.03125,
+          "t80_median_reachers": 22.5
+        },
+        "12": {
+          "final_median": 0.1953125,
+          "final_mean": 0.250732421875,
+          "frac_reach80": 0.0625,
+          "t80_median_reachers": 16.0
+        },
+        "16": {
+          "final_median": 0.251953125,
+          "final_mean": 0.42193603515625,
+          "frac_reach80": 0.234375,
+          "t80_median_reachers": 16.0
+        },
+        "20": {
+          "final_median": 0.3046875,
+          "final_mean": 0.55340576171875,
+          "frac_reach80": 0.390625,
+          "t80_median_reachers": 14.0
+        },
+        "24": {
+          "final_median": 1.0,
+          "final_mean": 0.71783447265625,
+          "frac_reach80": 0.59375,
+          "t80_median_reachers": 13.0
+        },
+        "32": {
+          "final_median": 1.0,
+          "final_mean": 0.96697998046875,
+          "frac_reach80": 0.953125,
+          "t80_median_reachers": 13.0
+        }
+      },
+      "border": {
+        "8": {
+          "final_median": 0.15234375,
+          "final_mean": 0.16265869140625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "12": {
+          "final_median": 0.17578125,
+          "final_mean": 0.20294189453125,
+          "frac_reach80": 0.015625,
+          "t80_median_reachers": 15.0
+        },
+        "16": {
+          "final_median": 0.20703125,
+          "final_mean": 0.26513671875,
+          "frac_reach80": 0.0625,
+          "t80_median_reachers": 15.5
+        },
+        "20": {
+          "final_median": 0.248046875,
+          "final_mean": 0.38006591796875,
+          "frac_reach80": 0.171875,
+          "t80_median_reachers": 15.0
+        },
+        "24": {
+          "final_median": 0.318359375,
+          "final_mean": 0.54608154296875,
+          "frac_reach80": 0.375,
+          "t80_median_reachers": 16.0
+        },
+        "32": {
+          "final_median": 1.0,
+          "final_mean": 0.847412109375,
+          "frac_reach80": 0.78125,
+          "t80_median_reachers": 15.0
+        }
+      },
+      "random": {
+        "8": {
+          "final_median": 0.1328125,
+          "final_mean": 0.15228271484375,
+          "frac_reach80": 0.015625,
+          "t80_median_reachers": 16.0
+        },
+        "12": {
+          "final_median": 0.142578125,
+          "final_mean": 0.17474365234375,
+          "frac_reach80": 0.03125,
+          "t80_median_reachers": 15.0
+        },
+        "16": {
+          "final_median": 0.15625,
+          "final_mean": 0.2159423828125,
+          "frac_reach80": 0.0625,
+          "t80_median_reachers": 14.5
+        },
+        "20": {
+          "final_median": 0.17578125,
+          "final_mean": 0.2919921875,
+          "frac_reach80": 0.140625,
+          "t80_median_reachers": 16.0
+        },
+        "24": {
+          "final_median": 0.205078125,
+          "final_mean": 0.42108154296875,
+          "frac_reach80": 0.28125,
+          "t80_median_reachers": 15.0
+        },
+        "32": {
+          "final_median": 1.0,
+          "final_mean": 0.62261962890625,
+          "frac_reach80": 0.515625,
+          "t80_median_reachers": 15.0
+        }
+      },
+      "adaptive": {
+        "8": {
+          "final_median": 0.15234375,
+          "final_mean": 0.1607666015625,
+          "frac_reach80": 0.0,
+          "t80_median_reachers": null
+        },
+        "12": {
+          "final_median": 0.1796875,
+          "final_mean": 0.2064208984375,
+          "frac_reach80": 0.03125,
+          "t80_median_reachers": 22.0
+        },
+        "16": {
+          "final_median": 0.201171875,
+          "final_mean": 0.23291015625,
+          "frac_reach80": 0.03125,
+          "t80_median_reachers": 15.5
+        },
+        "20": {
+          "final_median": 0.2265625,
+          "final_mean": 0.2645263671875,
+          "frac_reach80": 0.03125,
+          "t80_median_reachers": 13.5
+        },
+        "24": {
+          "final_median": 0.259765625,
+          "final_mean": 0.33721923828125,
+          "frac_reach80": 0.09375,
+          "t80_median_reachers": 15.0
+        },
+        "32": {
+          "final_median": 0.322265625,
+          "final_mean": 0.51544189453125,
+          "frac_reach80": 0.296875,
+          "t80_median_reachers": 17.0
+        }
+      },
+      "entropy_hub": {
+        "8": {
+          "final_median": 0.154296875,
+          "final_mean": 0.20135498046875,
+          "frac_reach80": 0.046875,
+          "t80_median_reachers": 21.0
+        },
+        "12": {
+          "final_median": 0.185546875,
+          "final_mean": 0.27490234375,
+          "frac_reach80": 0.09375,
+          "t80_median_reachers": 14.0
+        },
+        "16": {
+          "final_median": 0.23828125,
+          "final_mean": 0.4398193359375,
+          "frac_reach80": 0.28125,
+          "t80_median_reachers": 14.0
+        },
+        "20": {
+          "final_median": 0.490234375,
+          "final_mean": 0.6156005859375,
+          "frac_reach80": 0.484375,
+          "t80_median_reachers": 13.0
+        },
+        "24": {
+          "final_median": 1.0,
+          "final_mean": 0.77313232421875,
+          "frac_reach80": 0.6875,
+          "t80_median_reachers": 14.0
+        },
+        "32": {
+          "final_median": 1.0,
+          "final_mean": 0.9468994140625,
+          "frac_reach80": 0.921875,
+          "t80_median_reachers": 13.0
+        }
+      },
+      "nucleation": {
+        "8": {
+          "final_median": 0.158203125,
+          "final_mean": 0.19488525390625,
+          "frac_reach80": 0.03125,
+          "t80_median_reachers": 13.5
+        },
+        "12": {
+          "final_median": 0.197265625,
+          "final_mean": 0.34564208984375,
+          "frac_reach80": 0.1875,
+          "t80_median_reachers": 13.0
+        },
+        "16": {
+          "final_median": 0.26171875,
+          "final_mean": 0.5440673828125,
+          "frac_reach80": 0.421875,
+          "t80_median_reachers": 12.0
+        },
+        "20": {
+          "final_median": 1.0,
+          "final_mean": 0.68621826171875,
+          "frac_reach80": 0.609375,
+          "t80_median_reachers": 12.0
+        },
+        "24": {
+          "final_median": 1.0,
+          "final_mean": 0.70849609375,
+          "frac_reach80": 0.640625,
+          "t80_median_reachers": 12.0
+        },
+        "32": {
+          "final_median": 1.0,
+          "final_mean": 0.7352294921875,
+          "frac_reach80": 0.671875,
+          "t80_median_reachers": 11.0
+        }
+      }
+    },
+    "convert_ranking_B16_fresh": {
+      "random": {
+        "final_median": 1.0,
+        "final_mean": 0.84423828125,
+        "frac_reach80": 0.796875,
+        "t80_median_reachers": 12.0
+      },
+      "highest_error": {
+        "final_median": 1.0,
+        "final_mean": 0.9049072265625,
+        "frac_reach80": 0.875,
+        "t80_median_reachers": 10.0
+      },
+      "lowest_theta": {
+        "final_median": 0.279296875,
+        "final_mean": 0.4937744140625,
+        "frac_reach80": 0.328125,
+        "t80_median_reachers": 15.0
+      },
+      "highest_theta": {
+        "final_median": 1.0,
+        "final_mean": 0.88116455078125,
+        "frac_reach80": 0.84375,
+        "t80_median_reachers": 9.5
+      },
+      "border": {
+        "final_median": 0.263671875,
+        "final_mean": 0.4495849609375,
+        "frac_reach80": 0.265625,
+        "t80_median_reachers": 15.0
+      },
+      "hub": {
+        "final_median": 1.0,
+        "final_mean": 0.89306640625,
+        "frac_reach80": 0.859375,
+        "t80_median_reachers": 11.0
+      },
+      "disagreement": {
+        "final_median": 0.25390625,
+        "final_mean": 0.3804931640625,
+        "frac_reach80": 0.171875,
+        "t80_median_reachers": 15.0
+      },
+      "entropy": {
+        "final_median": 1.0,
+        "final_mean": 0.84112548828125,
+        "frac_reach80": 0.78125,
+        "t80_median_reachers": 11.0
+      },
+      "frontier": {
+        "final_median": 0.21875,
+        "final_mean": 0.29791259765625,
+        "frac_reach80": 0.09375,
+        "t80_median_reachers": 14.0
+      },
+      "adaptive": {
+        "final_median": 0.2109375,
+        "final_mean": 0.2470703125,
+        "frac_reach80": 0.03125,
+        "t80_median_reachers": 13.5
+      },
+      "multi_coord": {
+        "final_median": 0.23828125,
+        "final_mean": 0.37567138671875,
+        "frac_reach80": 0.171875,
+        "t80_median_reachers": 12.0
+      },
+      "multi_uncoord": {
+        "final_median": 0.1328125,
+        "final_mean": 0.13775634765625,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      }
+    },
+    "convert_ranking_B8_fresh": {
+      "random": {
+        "final_median": 0.1796875,
+        "final_mean": 0.29791259765625,
+        "frac_reach80": 0.140625,
+        "t80_median_reachers": 15.0
+      },
+      "entropy": {
+        "final_median": 0.189453125,
+        "final_mean": 0.28082275390625,
+        "frac_reach80": 0.109375,
+        "t80_median_reachers": 14.0
+      },
+      "hub": {
+        "final_median": 0.181640625,
+        "final_mean": 0.30767822265625,
+        "frac_reach80": 0.140625,
+        "t80_median_reachers": 12.0
+      },
+      "lowest_theta": {
+        "final_median": 0.166015625,
+        "final_mean": 0.2071533203125,
+        "frac_reach80": 0.046875,
+        "t80_median_reachers": 18.0
+      },
+      "entropy_hub": {
+        "final_median": 0.19140625,
+        "final_mean": 0.2874755859375,
+        "frac_reach80": 0.125,
+        "t80_median_reachers": 14.0
+      },
+      "nucleation": {
+        "final_median": 0.17578125,
+        "final_mean": 0.21832275390625,
+        "frac_reach80": 0.046875,
+        "t80_median_reachers": 12.0
+      },
+      "adaptive": {
+        "final_median": 0.15625,
+        "final_mean": 0.1639404296875,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      }
+    },
+    "timing_entropy_B24_fresh": {
+      "pulse": {
+        "final_median": 1.0,
+        "final_mean": 0.88494873046875,
+        "frac_reach80": 0.84375,
+        "t80_median_reachers": 10.0
+      },
+      "continuous": {
+        "final_median": 1.0,
+        "final_mean": 0.77374267578125,
+        "frac_reach80": 0.703125,
+        "t80_median_reachers": 13.0
+      },
+      "periodic": {
+        "final_median": 0.205078125,
+        "final_mean": 0.2576904296875,
+        "frac_reach80": 0.0625,
+        "t80_median_reachers": 23.0
+      },
+      "delayed": {
+        "final_median": 0.1875,
+        "final_mean": 0.20220947265625,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      }
+    },
+    "adversarial_near_threshold_fresh": {
+      "none_q14": {
+        "final_median": 0.2265625,
+        "final_mean": 0.4320068359375,
+        "frac_reach80": 0.28125,
+        "t80_median_reachers": 12.0
+      },
+      "adv_q14_B16": {
+        "final_median": 0.162109375,
+        "final_mean": 0.16583251953125,
+        "frac_reach80": 0.0,
+        "t80_median_reachers": null
+      },
+      "adv_q16_B16": {
+        "final_median": 0.203125,
+        "final_mean": 0.33154296875,
+        "frac_reach80": 0.15625,
+        "t80_median_reachers": 10.0
+      },
+      "none_q16": {
+        "final_median": 1.0,
+        "final_mean": 0.78021240234375,
+        "frac_reach80": 0.703125,
+        "t80_median_reachers": 9.0
+      }
+    }
+  }
+}

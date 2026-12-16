@@ -88,3 +88,53 @@ Files: `crystallize.py` (model, v0.4.0 code verbatim),
 `results_v0.4.0.md`, `results_v0.4.0.json`, `LICENSE` (AGPL-3.0).
 
 Measured. Not claimed.
+
+## v0.2.0 external-agent calibration execution (1/7 prereg PASS)
+
+External agents (outside calibrators/healers/observers with a
+node-intervention budget) injected into a spatial crystallize
+membrane (16×16 torus + shortcuts, q0=0.10 sub-threshold).
+Prereg `prereg_v0.2.0.md` frozen before measuring; primary
+1101–1164, robustness 1201–1264 agree: **G3 mode ordering PASS**
+(convert ≥ calibrate ≥ observe = nothing); G1/G2/G4/G5/G6/G7 FAIL
+kept — adaptive frontier targeting at 6.25% dose does not ignite
+(final 0.203), q* lowers only 0.16→0.14, adversarial B=16 cannot
+stop an above-threshold cascade (q0=0.22 final 1.000).
+
+Exploratory + post-hoc fresh-seed findings (`results_v0.2.0.md`):
+**scattered nucleation beats frontier concentration.** Entropy-guided
+and hub targeting crystallize at B=32 (median 1.000, reach-80% 0.91,
+t80 12); entropy/nucleation minimal calibrate dose B=20 (7.8%);
+convert scattered blockers B=16 median 1.000 while calibrating
+blockers is pure waste; pulse/continuous early ≫ periodic/delayed
+at threshold dose; coordinated multi-agent B=32 median 1.000 vs
+uncoordinated duplicate targeting 0.152; adversarial suppression
+works only near threshold (q0=0.16: 1.000→0.203). Observer alone
+still does exactly nothing. Classical toy only, metaphor, explicit
+non-claims above retained.
+
+Run: `python3 run_v020.py` (claims + ranking),
+`python3 run_v020_exploratory.py` (post-hoc fresh seeds).
+Files added: `prereg_v0.2.0.md`, `results_v0.2.0.md`,
+`results_v0.2.0.json`, `run_v020.py`, `run_v020_exploratory.py`,
+`test_crystallize_v020.py`; external-agent model appended to
+`crystallize.py`.
+
+## v0.3.0/v0.3.1 corrected external-agent laws (5/6 + 4/4)
+
+Preregs frozen first; v0.2.0 FAILs stay FAIL. v0.3.0 (primary
+2101-2164, robustness 2201-2264): mode x strategy law (convert
+blockers 1.000, calibrate blockers 0.109, convert frontier 0.219,
+convert random 1.000), timing at threshold dose (pulse 1.000 vs
+delayed 0.188/periodic 0.205), adversarial threshold law (q0=0.16
+suppressed 1.000->0.207, q0=0.22 immune 1.000), coordination at
+scale (B=32: 1.000 vs 0.152), observer exactly nothing, entropy
+B=32 1.000 vs frontier 0.299 — all PASS. K2 nucleation-dose median
+claim FAIL kept: entropy B=20 median 0.293 primary vs 1.000
+robustness. v0.3.1 (fresh 2301-2364/2401-2464) 4/4 PASS: B=20 is
+bimodal coin-flip (reach80 0.50/0.48, stall 0.48/0.52), reach dose
+law monotone (B=8..32 reach 0.02->0.97), mean B=24 0.77/0.69 vs
+adaptive 0.32, pulse reach 0.844. Dose is an ignition probability:
+~50% at B=20, 84% pulse B=24, >93% B=32. Run `run_v030.py`,
+`run_v031.py`; files `prereg/results_v0.3.0.*`,
+`prereg/results_v0.3.1.*`, `test_crystallize_v030.py`.

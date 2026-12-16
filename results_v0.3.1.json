@@ -1,0 +1,112 @@
+{
+  "primary": {
+    "entropy_dose": {
+      "8": {
+        "final_median": 0.16015625,
+        "final_mean": 0.17840576171875,
+        "frac_reach80": 0.015625,
+        "t80_median_reachers": 23.0
+      },
+      "16": {
+        "final_median": 0.236328125,
+        "final_mean": 0.40264892578125,
+        "frac_reach80": 0.234375,
+        "t80_median_reachers": 19.0
+      },
+      "20": {
+        "final_median": 0.71875,
+        "final_mean": 0.6248779296875,
+        "frac_reach80": 0.5,
+        "t80_median_reachers": 15.0
+      },
+      "24": {
+        "final_median": 1.0,
+        "final_mean": 0.768310546875,
+        "frac_reach80": 0.6875,
+        "t80_median_reachers": 14.0
+      },
+      "32": {
+        "final_median": 1.0,
+        "final_mean": 0.97845458984375,
+        "frac_reach80": 0.96875,
+        "t80_median_reachers": 12.0
+      }
+    },
+    "frac_final_le_040_B20": 0.484375,
+    "adaptive_B24": {
+      "final_median": 0.255859375,
+      "final_mean": 0.32305908203125,
+      "frac_reach80": 0.078125,
+      "t80_median_reachers": 18.0
+    },
+    "pulse_B24": {
+      "final_median": 1.0,
+      "final_mean": 0.8878173828125,
+      "frac_reach80": 0.84375,
+      "t80_median_reachers": 10.5
+    },
+    "claims": {
+      "L1_bimodality_B20": true,
+      "L2_reach_dose_law": true,
+      "L3_mean_dose_law": true,
+      "L4_pulse_reach": true
+    },
+    "pass": 4,
+    "total": 4
+  },
+  "robustness": {
+    "entropy_dose": {
+      "8": {
+        "final_median": 0.154296875,
+        "final_mean": 0.18377685546875,
+        "frac_reach80": 0.03125,
+        "t80_median_reachers": 15.0
+      },
+      "16": {
+        "final_median": 0.220703125,
+        "final_mean": 0.4315185546875,
+        "frac_reach80": 0.28125,
+        "t80_median_reachers": 16.5
+      },
+      "20": {
+        "final_median": 0.306640625,
+        "final_mean": 0.59405517578125,
+        "frac_reach80": 0.484375,
+        "t80_median_reachers": 13.0
+      },
+      "24": {
+        "final_median": 1.0,
+        "final_mean": 0.6927490234375,
+        "frac_reach80": 0.59375,
+        "t80_median_reachers": 13.0
+      },
+      "32": {
+        "final_median": 1.0,
+        "final_mean": 0.9560546875,
+        "frac_reach80": 0.9375,
+        "t80_median_reachers": 12.5
+      }
+    },
+    "frac_final_le_040_B20": 0.515625,
+    "adaptive_B24": {
+      "final_median": 0.251953125,
+      "final_mean": 0.31707763671875,
+      "frac_reach80": 0.078125,
+      "t80_median_reachers": 15.0
+    },
+    "pulse_B24": {
+      "final_median": 1.0,
+      "final_mean": 0.88427734375,
+      "frac_reach80": 0.84375,
+      "t80_median_reachers": 10.0
+    },
+    "claims": {
+      "L1_bimodality_B20": true,
+      "L2_reach_dose_law": true,
+      "L3_mean_dose_law": true,
+      "L4_pulse_reach": true
+    },
+    "pass": 4,
+    "total": 4
+  }
+}
